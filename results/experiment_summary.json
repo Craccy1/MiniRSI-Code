@@ -1,0 +1,5062 @@
+{
+  "runtime_sec": 55.02,
+  "seeds": [
+    42,
+    102,
+    202,
+    302,
+    402
+  ],
+  "budget_bin_pack": 360,
+  "budget_transfer": 200,
+  "reference_bin_pack": {
+    "First-Fit": {
+      "evolve": {
+        "score": 94.226,
+        "excess_pct": 6.138,
+        "eval_ms": 2.96,
+        "ast_nodes": 11
+      },
+      "meta_val": {
+        "score": 94.537,
+        "excess_pct": 5.79,
+        "eval_ms": 1.525,
+        "ast_nodes": 11
+      },
+      "ood_bimodal": {
+        "score": 90.943,
+        "excess_pct": 10.031,
+        "eval_ms": 5.81,
+        "ast_nodes": 11
+      },
+      "ood_large": {
+        "score": 95.516,
+        "excess_pct": 4.698,
+        "eval_ms": 11.61,
+        "ast_nodes": 11
+      },
+      "ood_uniform": {
+        "score": 92.99,
+        "excess_pct": 7.568,
+        "eval_ms": 5.461,
+        "ast_nodes": 11
+      },
+      "ood_avg": 93.15
+    },
+    "Best-Fit": {
+      "evolve": {
+        "score": 94.226,
+        "excess_pct": 6.138,
+        "eval_ms": 2.385,
+        "ast_nodes": 21
+      },
+      "meta_val": {
+        "score": 94.803,
+        "excess_pct": 5.492,
+        "eval_ms": 1.586,
+        "ast_nodes": 21
+      },
+      "ood_bimodal": {
+        "score": 91.218,
+        "excess_pct": 9.713,
+        "eval_ms": 6.194,
+        "ast_nodes": 21
+      },
+      "ood_large": {
+        "score": 96.209,
+        "excess_pct": 3.943,
+        "eval_ms": 11.644,
+        "ast_nodes": 21
+      },
+      "ood_uniform": {
+        "score": 93.942,
+        "excess_pct": 6.48,
+        "eval_ms": 5.49,
+        "ast_nodes": 21
+      },
+      "ood_avg": 93.79
+    },
+    "Worst-Fit": {
+      "evolve": {
+        "score": 90.625,
+        "excess_pct": 10.374,
+        "eval_ms": 2.691,
+        "ast_nodes": 19
+      },
+      "meta_val": {
+        "score": 90.361,
+        "excess_pct": 10.714,
+        "eval_ms": 1.857,
+        "ast_nodes": 19
+      },
+      "ood_bimodal": {
+        "score": 85.758,
+        "excess_pct": 16.639,
+        "eval_ms": 8.06,
+        "ast_nodes": 19
+      },
+      "ood_large": {
+        "score": 89.328,
+        "excess_pct": 11.973,
+        "eval_ms": 15.941,
+        "ast_nodes": 19
+      },
+      "ood_uniform": {
+        "score": 85.94,
+        "excess_pct": 16.401,
+        "eval_ms": 7.253,
+        "ast_nodes": 19
+      },
+      "ood_avg": 87.009
+    },
+    "Exact-Or-Best-Fit": {
+      "evolve": {
+        "score": 94.226,
+        "excess_pct": 6.138,
+        "eval_ms": 2.419,
+        "ast_nodes": 34
+      },
+      "meta_val": {
+        "score": 94.803,
+        "excess_pct": 5.492,
+        "eval_ms": 1.615,
+        "ast_nodes": 34
+      },
+      "ood_bimodal": {
+        "score": 91.218,
+        "excess_pct": 9.713,
+        "eval_ms": 6.569,
+        "ast_nodes": 34
+      },
+      "ood_large": {
+        "score": 96.209,
+        "excess_pct": 3.943,
+        "eval_ms": 11.974,
+        "ast_nodes": 34
+      },
+      "ood_uniform": {
+        "score": 93.942,
+        "excess_pct": 6.48,
+        "eval_ms": 5.423,
+        "ast_nodes": 34
+      },
+      "ood_avg": 93.79
+    }
+  },
+  "summary_bin_pack": {
+    "baseline_random": {
+      "evolve": {
+        "mean": 94.667,
+        "std": 0.083
+      },
+      "ood_bimodal": {
+        "mean": 91.109,
+        "std": 0.045
+      },
+      "ood_large": {
+        "mean": 95.831,
+        "std": 0.321
+      },
+      "ood_uniform": {
+        "mean": 93.652,
+        "std": 0.138
+      },
+      "ood_avg": {
+        "mean": 93.531,
+        "std": 0.138
+      },
+      "id_ood_gap": {
+        "mean": 1.137,
+        "std": 0.114
+      },
+      "ast_nodes": {
+        "mean": 129.4,
+        "std": 3.666
+      },
+      "ood_eval_ms": {
+        "mean": 34.712,
+        "std": 0.802
+      },
+      "meta_generations": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "stage1_pruned": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "rejected_critic": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "rejected_cost": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "si_fixed": {
+      "evolve": {
+        "mean": 94.993,
+        "std": 0.261
+      },
+      "ood_bimodal": {
+        "mean": 90.964,
+        "std": 0.307
+      },
+      "ood_large": {
+        "mean": 96.038,
+        "std": 0.4
+      },
+      "ood_uniform": {
+        "mean": 93.671,
+        "std": 0.486
+      },
+      "ood_avg": {
+        "mean": 93.558,
+        "std": 0.383
+      },
+      "id_ood_gap": {
+        "mean": 1.436,
+        "std": 0.608
+      },
+      "ast_nodes": {
+        "mean": 177.2,
+        "std": 26.634
+      },
+      "ood_eval_ms": {
+        "mean": 35.929,
+        "std": 1.839
+      },
+      "meta_generations": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "stage1_pruned": {
+        "mean": 0.4,
+        "std": 0.8
+      },
+      "rejected_critic": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "rejected_cost": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "rsi_unreg": {
+      "evolve": {
+        "mean": 95.059,
+        "std": 0.127
+      },
+      "ood_bimodal": {
+        "mean": 90.956,
+        "std": 0.281
+      },
+      "ood_large": {
+        "mean": 95.85,
+        "std": 0.539
+      },
+      "ood_uniform": {
+        "mean": 93.77,
+        "std": 0.404
+      },
+      "ood_avg": {
+        "mean": 93.525,
+        "std": 0.319
+      },
+      "id_ood_gap": {
+        "mean": 1.533,
+        "std": 0.359
+      },
+      "ast_nodes": {
+        "mean": 299.8,
+        "std": 95.179
+      },
+      "ood_eval_ms": {
+        "mean": 42.299,
+        "std": 5.556
+      },
+      "meta_generations": {
+        "mean": 3.0,
+        "std": 0.632
+      },
+      "stage1_pruned": {
+        "mean": 1.0,
+        "std": 1.265
+      },
+      "rejected_critic": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "rejected_cost": {
+        "mean": 32.4,
+        "std": 64.8
+      }
+    },
+    "rsi_reg": {
+      "evolve": {
+        "mean": 94.753,
+        "std": 0.004
+      },
+      "ood_bimodal": {
+        "mean": 91.127,
+        "std": 0.084
+      },
+      "ood_large": {
+        "mean": 96.525,
+        "std": 0.181
+      },
+      "ood_uniform": {
+        "mean": 93.928,
+        "std": 0.255
+      },
+      "ood_avg": {
+        "mean": 93.86,
+        "std": 0.097
+      },
+      "id_ood_gap": {
+        "mean": 0.892,
+        "std": 0.095
+      },
+      "ast_nodes": {
+        "mean": 111.2,
+        "std": 4.534
+      },
+      "ood_eval_ms": {
+        "mean": 31.758,
+        "std": 1.2
+      },
+      "meta_generations": {
+        "mean": 2.6,
+        "std": 0.49
+      },
+      "stage1_pruned": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "rejected_critic": {
+        "mean": 42.8,
+        "std": 6.853
+      },
+      "rejected_cost": {
+        "mean": 72.8,
+        "std": 23.532
+      }
+    }
+  },
+  "raw_runs_bin_pack": {
+    "baseline_random": [
+      {
+        "mode": "baseline_random",
+        "domain": "bin_pack",
+        "seed": 42,
+        "total_evals": 360,
+        "accepted_count": 2,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 0,
+        "best_ast_nodes": 130,
+        "best_code_lines": 11,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (0.7325) * (item_r / (rem / float(cap) + 0.05))\n    score += (1.6513) * (-(after_r ** 3))\n    score += (-1.0712) * (-abs(after_r - avg_r))\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.7352,
+            "excess_pct": 5.5697,
+            "eval_ms": 3.228
+          },
+          "meta_val": {
+            "score": 94.5375,
+            "excess_pct": 5.79,
+            "eval_ms": 2.121
+          },
+          "ood_bimodal": {
+            "score": 91.137,
+            "excess_pct": 9.8153,
+            "eval_ms": 10.796
+          },
+          "ood_large": {
+            "score": 96.3927,
+            "excess_pct": 3.7458,
+            "eval_ms": 15.602
+          },
+          "ood_uniform": {
+            "score": 93.859,
+            "excess_pct": 6.5792,
+            "eval_ms": 7.977
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/baseline_random_seed42/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "SI_Fixed_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 2,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 10.0,
+              "beta1": 10.0,
+              "max_ast_nodes": 400,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.22,
+                "add_term": 0.22,
+                "diag_branch": 0.18,
+                "raw_band_branch": 0.16,
+                "prune_simplify": 0.1,
+                "swap_term": 0.12
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.2294,
+            "best_nodes": 132,
+            "meta_gen": 0
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.7352,
+            "best_nodes": 130,
+            "meta_gen": 0
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.7352,
+            "best_nodes": 130,
+            "meta_gen": 0
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.7352,
+            "best_nodes": 130,
+            "meta_gen": 0
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.7352,
+            "best_nodes": 130,
+            "meta_gen": 0
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.7352,
+            "best_nodes": 130,
+            "meta_gen": 0
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.7352,
+            "best_nodes": 130,
+            "meta_gen": 0
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.7352,
+            "best_nodes": 130,
+            "meta_gen": 0
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.7352,
+            "best_nodes": 130,
+            "meta_gen": 0
+          }
+        ],
+        "ood_avg": 93.7962,
+        "id_ood_gap": 0.939
+      },
+      {
+        "mode": "baseline_random",
+        "domain": "bin_pack",
+        "seed": 102,
+        "total_evals": 360,
+        "accepted_count": 1,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 0,
+        "best_ast_nodes": 128,
+        "best_code_lines": 11,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (-1.3648) * (-(after_r ** 2))\n    score += (0.5523) * (item_r / (rem / float(cap) + 0.05))\n    score += (-1.5498) * (-(after_r ** 3))\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.5655,
+            "excess_pct": 5.7593,
+            "eval_ms": 3.177
+          },
+          "meta_val": {
+            "score": 94.2723,
+            "excess_pct": 6.0876,
+            "eval_ms": 2.202
+          },
+          "ood_bimodal": {
+            "score": 91.1493,
+            "excess_pct": 9.8121,
+            "eval_ms": 11.357
+          },
+          "ood_large": {
+            "score": 95.5154,
+            "excess_pct": 4.6989,
+            "eval_ms": 15.861
+          },
+          "ood_uniform": {
+            "score": 93.7677,
+            "excess_pct": 6.6746,
+            "eval_ms": 8.354
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/baseline_random_seed102/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "SI_Fixed_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 2,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 10.0,
+              "beta1": 10.0,
+              "max_ast_nodes": 400,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.22,
+                "add_term": 0.22,
+                "diag_branch": 0.18,
+                "raw_band_branch": 0.16,
+                "prune_simplify": 0.1,
+                "swap_term": 0.12
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.5655,
+            "best_nodes": 128,
+            "meta_gen": 0
+          }
+        ],
+        "ood_avg": 93.4775,
+        "id_ood_gap": 1.088
+      },
+      {
+        "mode": "baseline_random",
+        "domain": "bin_pack",
+        "seed": 202,
+        "total_evals": 360,
+        "accepted_count": 3,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 0,
+        "best_ast_nodes": 128,
+        "best_code_lines": 11,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (1.9123) * (-(after_r * (1.0 - after_r)))\n    score += (1.6918) * (-((after_r - 0.25) ** 2))\n    score += (-1.2395) * (-abs(after_r - avg_r))\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.7352,
+            "excess_pct": 5.5697,
+            "eval_ms": 3.112
+          },
+          "meta_val": {
+            "score": 95.0623,
+            "excess_pct": 5.2017,
+            "eval_ms": 2.069
+          },
+          "ood_bimodal": {
+            "score": 91.0545,
+            "excess_pct": 9.9179,
+            "eval_ms": 10.468
+          },
+          "ood_large": {
+            "score": 95.8953,
+            "excess_pct": 4.287,
+            "eval_ms": 15.091
+          },
+          "ood_uniform": {
+            "score": 93.5186,
+            "excess_pct": 6.9675,
+            "eval_ms": 7.784
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/baseline_random_seed202/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "SI_Fixed_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 2,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 10.0,
+              "beta1": 10.0,
+              "max_ast_nodes": 400,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.22,
+                "add_term": 0.22,
+                "diag_branch": 0.18,
+                "raw_band_branch": 0.16,
+                "prune_simplify": 0.1,
+                "swap_term": 0.12
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.5655,
+            "best_nodes": 131,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.5655,
+            "best_nodes": 131,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.5655,
+            "best_nodes": 131,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.5655,
+            "best_nodes": 131,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.7352,
+            "best_nodes": 128,
+            "meta_gen": 0
+          }
+        ],
+        "ood_avg": 93.4895,
+        "id_ood_gap": 1.2457
+      },
+      {
+        "mode": "baseline_random",
+        "domain": "bin_pack",
+        "seed": 302,
+        "total_evals": 360,
+        "accepted_count": 4,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 0,
+        "best_ast_nodes": 125,
+        "best_code_lines": 11,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (0.4271) * (-((after_r - 0.25) ** 2))\n    score += (-1.9140) * (-(after_r ** 3))\n    score += (-1.8754) * (-((after_r - 0.25) ** 2))\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.5655,
+            "excess_pct": 5.7593,
+            "eval_ms": 3.162
+          },
+          "meta_val": {
+            "score": 94.5375,
+            "excess_pct": 5.79,
+            "eval_ms": 2.165
+          },
+          "ood_bimodal": {
+            "score": 91.1493,
+            "excess_pct": 9.8121,
+            "eval_ms": 11.004
+          },
+          "ood_large": {
+            "score": 95.5189,
+            "excess_pct": 4.6946,
+            "eval_ms": 16.109
+          },
+          "ood_uniform": {
+            "score": 93.5143,
+            "excess_pct": 6.9735,
+            "eval_ms": 8.281
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/baseline_random_seed302/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "SI_Fixed_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 2,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 10.0,
+              "beta1": 10.0,
+              "max_ast_nodes": 400,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.22,
+                "add_term": 0.22,
+                "diag_branch": 0.18,
+                "raw_band_branch": 0.16,
+                "prune_simplify": 0.1,
+                "swap_term": 0.12
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.2301,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.2301,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.2301,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.2301,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.2301,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.2301,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.4025,
+            "best_nodes": 112,
+            "meta_gen": 0
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.4025,
+            "best_nodes": 112,
+            "meta_gen": 0
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.4025,
+            "best_nodes": 112,
+            "meta_gen": 0
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.4025,
+            "best_nodes": 112,
+            "meta_gen": 0
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.5655,
+            "best_nodes": 125,
+            "meta_gen": 0
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.5655,
+            "best_nodes": 125,
+            "meta_gen": 0
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.5655,
+            "best_nodes": 125,
+            "meta_gen": 0
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.5655,
+            "best_nodes": 125,
+            "meta_gen": 0
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.5655,
+            "best_nodes": 125,
+            "meta_gen": 0
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.5655,
+            "best_nodes": 125,
+            "meta_gen": 0
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.5655,
+            "best_nodes": 125,
+            "meta_gen": 0
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.5655,
+            "best_nodes": 125,
+            "meta_gen": 0
+          }
+        ],
+        "ood_avg": 93.3942,
+        "id_ood_gap": 1.1713
+      },
+      {
+        "mode": "baseline_random",
+        "domain": "bin_pack",
+        "seed": 402,
+        "total_evals": 360,
+        "accepted_count": 2,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 0,
+        "best_ast_nodes": 136,
+        "best_code_lines": 11,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (-1.5243) * (-(after_r * (1.0 - after_r)))\n    score += (1.0781) * (item_r / (rem / float(cap) + 0.05))\n    score += (-0.4730) * (-abs(after_r - avg_r))\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.7352,
+            "excess_pct": 5.5697,
+            "eval_ms": 3.14
+          },
+          "meta_val": {
+            "score": 94.8026,
+            "excess_pct": 5.4924,
+            "eval_ms": 2.106
+          },
+          "ood_bimodal": {
+            "score": 91.0545,
+            "excess_pct": 9.9179,
+            "eval_ms": 11.013
+          },
+          "ood_large": {
+            "score": 95.8335,
+            "excess_pct": 4.353,
+            "eval_ms": 15.549
+          },
+          "ood_uniform": {
+            "score": 93.6013,
+            "excess_pct": 6.8751,
+            "eval_ms": 8.312
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/baseline_random_seed402/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "SI_Fixed_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 2,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 10.0,
+              "beta1": 10.0,
+              "max_ast_nodes": 400,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.22,
+                "add_term": 0.22,
+                "diag_branch": 0.18,
+                "raw_band_branch": 0.16,
+                "prune_simplify": 0.1,
+                "swap_term": 0.12
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.5655,
+            "best_nodes": 108,
+            "meta_gen": 0
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.7352,
+            "best_nodes": 136,
+            "meta_gen": 0
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.7352,
+            "best_nodes": 136,
+            "meta_gen": 0
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.7352,
+            "best_nodes": 136,
+            "meta_gen": 0
+          }
+        ],
+        "ood_avg": 93.4964,
+        "id_ood_gap": 1.2388
+      }
+    ],
+    "si_fixed": [
+      {
+        "mode": "si_fixed",
+        "domain": "bin_pack",
+        "seed": 42,
+        "total_evals": 360,
+        "accepted_count": 118,
+        "stage1_pruned": 2,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 0,
+        "best_ast_nodes": 229,
+        "best_code_lines": 27,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (-0.5122) * (after_r)\n    if 0.035 <= after_r <= 0.136:\n        score += (-2.5027)\n    if after == 0:\n        score += (1.6563)\n    if abs(after - 26) <= 1:\n        score += (1.6961)\n    if rem >= 43 and rem <= 53:\n        score += (0.4489)\n    if after == 0:\n        score += (3.9117)\n    if rem >= 35 and rem <= 45:\n        score += (-0.6911)\n    if after == 0:\n        score += (3.3346)\n    if abs(after - 21) <= 2:\n        score += (-1.6888)\n    if after >= 32 and after <= 35 and item >= 26:\n        score += (2.0938)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 95.4508,
+            "excess_pct": 4.7857,
+            "eval_ms": 3.316
+          },
+          "meta_val": {
+            "score": 94.532,
+            "excess_pct": 5.7969,
+            "eval_ms": 2.254
+          },
+          "ood_bimodal": {
+            "score": 90.6742,
+            "excess_pct": 10.3516,
+            "eval_ms": 11.976
+          },
+          "ood_large": {
+            "score": 95.6482,
+            "excess_pct": 4.5569,
+            "eval_ms": 17.381
+          },
+          "ood_uniform": {
+            "score": 93.1074,
+            "excess_pct": 7.4564,
+            "eval_ms": 9.645
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/si_fixed_seed42/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "SI_Fixed_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 2,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 10.0,
+              "beta1": 10.0,
+              "max_ast_nodes": 400,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.22,
+                "add_term": 0.22,
+                "diag_branch": 0.18,
+                "raw_band_branch": 0.16,
+                "prune_simplify": 0.1,
+                "swap_term": 0.12
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.7497,
+            "best_nodes": 99,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.7497,
+            "best_nodes": 99,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.7497,
+            "best_nodes": 99,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.7579,
+            "best_nodes": 127,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 95.1028,
+            "best_nodes": 187,
+            "meta_gen": 0
+          },
+          {
+            "eval": 120,
+            "best_evolve": 95.1028,
+            "best_nodes": 187,
+            "meta_gen": 0
+          },
+          {
+            "eval": 140,
+            "best_evolve": 95.1028,
+            "best_nodes": 187,
+            "meta_gen": 0
+          },
+          {
+            "eval": 160,
+            "best_evolve": 95.1028,
+            "best_nodes": 187,
+            "meta_gen": 0
+          },
+          {
+            "eval": 180,
+            "best_evolve": 95.2878,
+            "best_nodes": 206,
+            "meta_gen": 0
+          },
+          {
+            "eval": 200,
+            "best_evolve": 95.2878,
+            "best_nodes": 206,
+            "meta_gen": 0
+          },
+          {
+            "eval": 220,
+            "best_evolve": 95.2878,
+            "best_nodes": 206,
+            "meta_gen": 0
+          },
+          {
+            "eval": 240,
+            "best_evolve": 95.2878,
+            "best_nodes": 206,
+            "meta_gen": 0
+          },
+          {
+            "eval": 260,
+            "best_evolve": 95.2878,
+            "best_nodes": 206,
+            "meta_gen": 0
+          },
+          {
+            "eval": 280,
+            "best_evolve": 95.2878,
+            "best_nodes": 206,
+            "meta_gen": 0
+          },
+          {
+            "eval": 300,
+            "best_evolve": 95.2878,
+            "best_nodes": 206,
+            "meta_gen": 0
+          },
+          {
+            "eval": 320,
+            "best_evolve": 95.4508,
+            "best_nodes": 242,
+            "meta_gen": 0
+          },
+          {
+            "eval": 340,
+            "best_evolve": 95.4508,
+            "best_nodes": 242,
+            "meta_gen": 0
+          },
+          {
+            "eval": 360,
+            "best_evolve": 95.4508,
+            "best_nodes": 229,
+            "meta_gen": 0
+          }
+        ],
+        "ood_avg": 93.1433,
+        "id_ood_gap": 2.3075
+      },
+      {
+        "mode": "si_fixed",
+        "domain": "bin_pack",
+        "seed": 102,
+        "total_evals": 360,
+        "accepted_count": 172,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 0,
+        "best_ast_nodes": 172,
+        "best_code_lines": 18,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (0.4788) * (1.0 / (after_r + 0.05))\n    score += (-0.7725) * (-(after_r ** 2))\n    if abs(after - 10) <= 2:\n        score += (-2.1660)\n    if 0.038 <= after_r <= 0.174:\n        score += (-2.0471)\n    if after >= 17 and after <= 22 and item >= 20:\n        score += (1.6843)\n    if after == 0:\n        score += (2.9954)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.9268,
+            "excess_pct": 5.363,
+            "eval_ms": 3.213
+          },
+          "meta_val": {
+            "score": 95.3116,
+            "excess_pct": 4.9239,
+            "eval_ms": 2.182
+          },
+          "ood_bimodal": {
+            "score": 91.2449,
+            "excess_pct": 9.7028,
+            "eval_ms": 11.107
+          },
+          "ood_large": {
+            "score": 96.2751,
+            "excess_pct": 3.8753,
+            "eval_ms": 15.924
+          },
+          "ood_uniform": {
+            "score": 94.406,
+            "excess_pct": 5.9747,
+            "eval_ms": 8.102
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/si_fixed_seed102/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "SI_Fixed_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 2,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 10.0,
+              "beta1": 10.0,
+              "max_ast_nodes": 400,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.22,
+                "add_term": 0.22,
+                "diag_branch": 0.18,
+                "raw_band_branch": 0.16,
+                "prune_simplify": 0.1,
+                "swap_term": 0.12
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.3991,
+            "best_nodes": 123,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.5687,
+            "best_nodes": 138,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.7537,
+            "best_nodes": 151,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.7606,
+            "best_nodes": 149,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.7606,
+            "best_nodes": 149,
+            "meta_gen": 0
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.7606,
+            "best_nodes": 149,
+            "meta_gen": 0
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.7606,
+            "best_nodes": 149,
+            "meta_gen": 0
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.7606,
+            "best_nodes": 149,
+            "meta_gen": 0
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.9268,
+            "best_nodes": 203,
+            "meta_gen": 0
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.9268,
+            "best_nodes": 188,
+            "meta_gen": 0
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.9268,
+            "best_nodes": 183,
+            "meta_gen": 0
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.9268,
+            "best_nodes": 183,
+            "meta_gen": 0
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.9268,
+            "best_nodes": 183,
+            "meta_gen": 0
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.9268,
+            "best_nodes": 183,
+            "meta_gen": 0
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.9268,
+            "best_nodes": 172,
+            "meta_gen": 0
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.9268,
+            "best_nodes": 172,
+            "meta_gen": 0
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.9268,
+            "best_nodes": 172,
+            "meta_gen": 0
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.9268,
+            "best_nodes": 172,
+            "meta_gen": 0
+          }
+        ],
+        "ood_avg": 93.9753,
+        "id_ood_gap": 0.9515
+      },
+      {
+        "mode": "si_fixed",
+        "domain": "bin_pack",
+        "seed": 202,
+        "total_evals": 360,
+        "accepted_count": 94,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 0,
+        "best_ast_nodes": 153,
+        "best_code_lines": 19,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (-0.1000) * (after_r)\n    if 0.028 <= after_r <= 0.167:\n        score += (-1.0759)\n    if abs(after - 29) <= 4:\n        score += (2.1503)\n    if after == 0:\n        score += (2.6746)\n    if after == 0:\n        score += (4.4524)\n    if 0.035 <= after_r <= 0.094:\n        score += (-2.3877)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 95.0898,
+            "excess_pct": 5.1819,
+            "eval_ms": 3.209
+          },
+          "meta_val": {
+            "score": 94.5332,
+            "excess_pct": 5.8098,
+            "eval_ms": 2.196
+          },
+          "ood_bimodal": {
+            "score": 90.5159,
+            "excess_pct": 10.5535,
+            "eval_ms": 11.652
+          },
+          "ood_large": {
+            "score": 95.464,
+            "excess_pct": 4.7607,
+            "eval_ms": 16.426
+          },
+          "ood_uniform": {
+            "score": 93.1812,
+            "excess_pct": 7.3655,
+            "eval_ms": 8.916
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/si_fixed_seed202/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "SI_Fixed_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 2,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 10.0,
+              "beta1": 10.0,
+              "max_ast_nodes": 400,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.22,
+                "add_term": 0.22,
+                "diag_branch": 0.18,
+                "raw_band_branch": 0.16,
+                "prune_simplify": 0.1,
+                "swap_term": 0.12
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.913,
+            "best_nodes": 127,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.913,
+            "best_nodes": 127,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 120,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 140,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 160,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 180,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 200,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 220,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 240,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 260,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 280,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 300,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 320,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 340,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          },
+          {
+            "eval": 360,
+            "best_evolve": 95.0898,
+            "best_nodes": 153,
+            "meta_gen": 0
+          }
+        ],
+        "ood_avg": 93.0537,
+        "id_ood_gap": 2.0361
+      },
+      {
+        "mode": "si_fixed",
+        "domain": "bin_pack",
+        "seed": 302,
+        "total_evals": 360,
+        "accepted_count": 207,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 0,
+        "best_ast_nodes": 166,
+        "best_code_lines": 19,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (0.7965) * (1.0 / (after_r + 0.05))\n    if 0.038 <= after_r <= 0.097:\n        score += (-1.4141)\n    if 0.024 <= after_r <= 0.138:\n        score += (-0.6218)\n    if 0.01 <= after_r <= 0.13:\n        score += (-1.9876)\n    if 0.036 <= after_r <= 0.127:\n        score += (-2.8688)\n    if rem >= 38 and rem <= 48:\n        score += (0.9841)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.7497,
+            "excess_pct": 5.5614,
+            "eval_ms": 3.179
+          },
+          "meta_val": {
+            "score": 95.0623,
+            "excess_pct": 5.2017,
+            "eval_ms": 2.158
+          },
+          "ood_bimodal": {
+            "score": 91.2351,
+            "excess_pct": 9.711,
+            "eval_ms": 11.151
+          },
+          "ood_large": {
+            "score": 96.4021,
+            "excess_pct": 3.7363,
+            "eval_ms": 15.463
+          },
+          "ood_uniform": {
+            "score": 93.9598,
+            "excess_pct": 6.4664,
+            "eval_ms": 7.888
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/si_fixed_seed302/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "SI_Fixed_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 2,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 10.0,
+              "beta1": 10.0,
+              "max_ast_nodes": 400,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.22,
+                "add_term": 0.22,
+                "diag_branch": 0.18,
+                "raw_band_branch": 0.16,
+                "prune_simplify": 0.1,
+                "swap_term": 0.12
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.2331,
+            "best_nodes": 99,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.3956,
+            "best_nodes": 134,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.7497,
+            "best_nodes": 182,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.7497,
+            "best_nodes": 179,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          }
+        ],
+        "ood_avg": 93.8657,
+        "id_ood_gap": 0.884
+      },
+      {
+        "mode": "si_fixed",
+        "domain": "bin_pack",
+        "seed": 402,
+        "total_evals": 360,
+        "accepted_count": 88,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 0,
+        "best_ast_nodes": 166,
+        "best_code_lines": 17,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (-0.1000) * (after_r)\n    score += (-0.1634) * (-abs(after_r - avg_r))\n    score += (0.2636) * (-after_r)\n    if after >= 7 and after <= 11 and item >= 34:\n        score += (-2.1761)\n    if after == 0:\n        score += (2.2841)\n    if 0.031 <= after_r <= 0.137:\n        score += (-1.0960)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.7497,
+            "excess_pct": 5.5614,
+            "eval_ms": 3.143
+          },
+          "meta_val": {
+            "score": 95.3116,
+            "excess_pct": 4.9239,
+            "eval_ms": 2.129
+          },
+          "ood_bimodal": {
+            "score": 91.1504,
+            "excess_pct": 9.8136,
+            "eval_ms": 10.681
+          },
+          "ood_large": {
+            "score": 96.3985,
+            "excess_pct": 3.7434,
+            "eval_ms": 15.552
+          },
+          "ood_uniform": {
+            "score": 93.6997,
+            "excess_pct": 6.7637,
+            "eval_ms": 7.783
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/si_fixed_seed402/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "SI_Fixed_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 2,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 10.0,
+              "beta1": 10.0,
+              "max_ast_nodes": 400,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.22,
+                "add_term": 0.22,
+                "diag_branch": 0.18,
+                "raw_band_branch": 0.16,
+                "prune_simplify": 0.1,
+                "swap_term": 0.12
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.7352,
+            "best_nodes": 140,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.7352,
+            "best_nodes": 140,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.7352,
+            "best_nodes": 140,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.7352,
+            "best_nodes": 140,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.7352,
+            "best_nodes": 140,
+            "meta_gen": 0
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.7497,
+            "best_nodes": 167,
+            "meta_gen": 0
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.7497,
+            "best_nodes": 167,
+            "meta_gen": 0
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.7497,
+            "best_nodes": 167,
+            "meta_gen": 0
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.7497,
+            "best_nodes": 167,
+            "meta_gen": 0
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.7497,
+            "best_nodes": 167,
+            "meta_gen": 0
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.7497,
+            "best_nodes": 167,
+            "meta_gen": 0
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.7497,
+            "best_nodes": 166,
+            "meta_gen": 0
+          }
+        ],
+        "ood_avg": 93.7495,
+        "id_ood_gap": 1.0002
+      }
+    ],
+    "rsi_unreg": [
+      {
+        "mode": "rsi_unreg",
+        "domain": "bin_pack",
+        "seed": 42,
+        "total_evals": 360,
+        "accepted_count": 61,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 162,
+        "meta_generations": 3,
+        "best_ast_nodes": 460,
+        "best_code_lines": 47,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (1.3255) * (-after_r)\n    score += (0.8101) * (-(after_r * (1.0 - after_r)))\n    score += (1.1145) * (1.0 / (after_r + 0.05))\n    score += (0.8658) * (-(after_r ** 3))\n    score += (0.9914) * (load_r * item_r)\n    score += (-1.4080) * (-(after_r ** 2))\n    score += (-1.2250) * (item_r / (rem / float(cap) + 0.05))\n    if abs(after - 29) <= 3:\n        score += (1.9548)\n    if abs(after - 20) <= 2:\n        score += (1.0439)\n    if after == 0:\n        score += (1.8385)\n    if abs(after - 23) <= 2:\n        score += (-2.4292)\n    if abs(after - 3) <= 3:\n        score += (2.0481)\n    if after >= 27 and after <= 32 and item >= 23:\n        score += (-2.1172)\n    if 0.018 <= after_r <= 0.152:\n        score += (-2.4568)\n    if abs(after - 30) <= 1:\n        score += (2.4376)\n    if after == 0:\n        score += (3.8341)\n    if rem >= 45 and rem <= 55:\n        score += (2.3201)\n    if 0.024 <= after_r <= 0.126:\n        score += (-1.2848)\n    if abs(after - 12) <= 2:\n        score += (-1.1249)\n    if after >= 29 and after <= 33 and item >= 45:\n        score += (1.9405)\n    if 0.021 <= after_r <= 0.14:\n        score += (-2.7128)\n    if after == 0:\n        score += (4.0355)\n    if after >= 17 and after <= 20 and item >= 44:\n        score += (-2.2701)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 95.0967,
+            "excess_pct": 5.1733,
+            "eval_ms": 4.649
+          },
+          "meta_val": {
+            "score": 95.0465,
+            "excess_pct": 5.2215,
+            "eval_ms": 3.136
+          },
+          "ood_bimodal": {
+            "score": 91.144,
+            "excess_pct": 9.8121,
+            "eval_ms": 18.797
+          },
+          "ood_large": {
+            "score": 96.4625,
+            "excess_pct": 3.6732,
+            "eval_ms": 20.945
+          },
+          "ood_uniform": {
+            "score": 94.3082,
+            "excess_pct": 6.0768,
+            "eval_ms": 12.726
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed42/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "RSI_Unreg_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2,
+                "add_term": 0.2,
+                "diag_branch": 0.15,
+                "raw_band_branch": 0.25,
+                "prune_simplify": 0.08,
+                "swap_term": 0.12
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 96,
+            "accepted": true,
+            "trial_gain": 0.343,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed42/improver_gen_1.py",
+            "meta": {
+              "gen": 1,
+              "name": "RSI_Unreg_U0_gen1",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.4259,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2294,
+                "add_term": 0.1923,
+                "diag_branch": 0.1634,
+                "raw_band_branch": 0.2521,
+                "prune_simplify": 0.0631,
+                "swap_term": 0.0996
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 176,
+            "accepted": false,
+            "trial_gain": 0.0
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 256,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed42/improver_gen_2.py",
+            "meta": {
+              "gen": 2,
+              "name": "RSI_Unreg_U0_gen2",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.2155,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2135,
+                "add_term": 0.1415,
+                "diag_branch": 0.1416,
+                "raw_band_branch": 0.3546,
+                "prune_simplify": 0.0454,
+                "swap_term": 0.1033
+              }
+            }
+          },
+          {
+            "meta_gen": 3,
+            "eval_step": 336,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed42/improver_gen_3.py",
+            "meta": {
+              "gen": 3,
+              "name": "RSI_Unreg_U0_gen3",
+              "parent_strategy": "greedy",
+              "lambda_temp": 1.9904,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2353,
+                "add_term": 0.1339,
+                "diag_branch": 0.1277,
+                "raw_band_branch": 0.3583,
+                "prune_simplify": 0.0321,
+                "swap_term": 0.1127
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.3959,
+            "best_nodes": 120,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.5687,
+            "best_nodes": 192,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.5687,
+            "best_nodes": 192,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.5806,
+            "best_nodes": 215,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 95.0967,
+            "best_nodes": 479,
+            "meta_gen": 1
+          },
+          {
+            "eval": 120,
+            "best_evolve": 95.0967,
+            "best_nodes": 479,
+            "meta_gen": 1
+          },
+          {
+            "eval": 140,
+            "best_evolve": 95.0967,
+            "best_nodes": 479,
+            "meta_gen": 1
+          },
+          {
+            "eval": 160,
+            "best_evolve": 95.0967,
+            "best_nodes": 473,
+            "meta_gen": 1
+          },
+          {
+            "eval": 180,
+            "best_evolve": 95.0967,
+            "best_nodes": 473,
+            "meta_gen": 1
+          },
+          {
+            "eval": 200,
+            "best_evolve": 95.0967,
+            "best_nodes": 473,
+            "meta_gen": 1
+          },
+          {
+            "eval": 220,
+            "best_evolve": 95.0967,
+            "best_nodes": 473,
+            "meta_gen": 1
+          },
+          {
+            "eval": 240,
+            "best_evolve": 95.0967,
+            "best_nodes": 473,
+            "meta_gen": 1
+          },
+          {
+            "eval": 260,
+            "best_evolve": 95.0967,
+            "best_nodes": 473,
+            "meta_gen": 2
+          },
+          {
+            "eval": 280,
+            "best_evolve": 95.0967,
+            "best_nodes": 473,
+            "meta_gen": 2
+          },
+          {
+            "eval": 300,
+            "best_evolve": 95.0967,
+            "best_nodes": 460,
+            "meta_gen": 2
+          },
+          {
+            "eval": 320,
+            "best_evolve": 95.0967,
+            "best_nodes": 460,
+            "meta_gen": 2
+          },
+          {
+            "eval": 340,
+            "best_evolve": 95.0967,
+            "best_nodes": 460,
+            "meta_gen": 3
+          },
+          {
+            "eval": 360,
+            "best_evolve": 95.0967,
+            "best_nodes": 460,
+            "meta_gen": 3
+          }
+        ],
+        "ood_avg": 93.9716,
+        "id_ood_gap": 1.1251
+      },
+      {
+        "mode": "rsi_unreg",
+        "domain": "bin_pack",
+        "seed": 102,
+        "total_evals": 360,
+        "accepted_count": 32,
+        "stage1_pruned": 3,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 2,
+        "best_ast_nodes": 357,
+        "best_code_lines": 38,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (-1.0760) * (after_r)\n    score += (-1.1274) * (-abs(after_r - avg_r))\n    if after == 0:\n        score += (0.7311)\n    if 0.026 <= after_r <= 0.134:\n        score += (-1.9699)\n    if 0.037 <= after_r <= 0.164:\n        score += (-1.4019)\n    if rem >= 42 and rem <= 52:\n        score += (-1.4632)\n    if after == 0:\n        score += (2.2331)\n    if abs(after - 11) <= 1:\n        score += (-0.8322)\n    if after >= 5 and after <= 11 and item >= 23:\n        score += (1.4261)\n    if after >= 31 and after <= 34 and item >= 33:\n        score += (-1.8835)\n    if after == 0:\n        score += (2.5359)\n    if after >= 18 and after <= 24 and item >= 31:\n        score += (-1.3154)\n    if after == 0:\n        score += (3.3590)\n    if abs(after - 26) <= 1:\n        score += (1.7640)\n    if after >= 16 and after <= 22 and item >= 28:\n        score += (-0.6360)\n    if after >= 4 and after <= 8 and item >= 41:\n        score += (-1.6414)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 95.2633,
+            "excess_pct": 4.9967,
+            "eval_ms": 3.827
+          },
+          "meta_val": {
+            "score": 94.5553,
+            "excess_pct": 5.7969,
+            "eval_ms": 2.501
+          },
+          "ood_bimodal": {
+            "score": 90.6742,
+            "excess_pct": 10.3516,
+            "eval_ms": 14.468
+          },
+          "ood_large": {
+            "score": 95.8374,
+            "excess_pct": 4.3538,
+            "eval_ms": 19.205
+          },
+          "ood_uniform": {
+            "score": 93.4541,
+            "excess_pct": 7.0672,
+            "eval_ms": 10.227
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed102/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "RSI_Unreg_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2,
+                "add_term": 0.2,
+                "diag_branch": 0.15,
+                "raw_band_branch": 0.25,
+                "prune_simplify": 0.08,
+                "swap_term": 0.12
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 96,
+            "accepted": true,
+            "trial_gain": 0.1731,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed102/improver_gen_1.py",
+            "meta": {
+              "gen": 1,
+              "name": "RSI_Unreg_U0_gen1",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.0073,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.1966,
+                "add_term": 0.176,
+                "diag_branch": 0.174,
+                "raw_band_branch": 0.2949,
+                "prune_simplify": 0.0513,
+                "swap_term": 0.1071
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 176,
+            "accepted": false,
+            "trial_gain": 0.0
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 256,
+            "accepted": false,
+            "trial_gain": 0.0
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 336,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed102/improver_gen_2.py",
+            "meta": {
+              "gen": 2,
+              "name": "RSI_Unreg_U0_gen2",
+              "parent_strategy": "greedy",
+              "lambda_temp": 1.6482,
+              "b_max": 4,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.235,
+                "add_term": 0.1397,
+                "diag_branch": 0.2441,
+                "raw_band_branch": 0.2526,
+                "prune_simplify": 0.0375,
+                "swap_term": 0.0911
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.9052,
+            "best_nodes": 217,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.9052,
+            "best_nodes": 217,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.9052,
+            "best_nodes": 217,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.9052,
+            "best_nodes": 217,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 95.0783,
+            "best_nodes": 323,
+            "meta_gen": 1
+          },
+          {
+            "eval": 120,
+            "best_evolve": 95.0783,
+            "best_nodes": 323,
+            "meta_gen": 1
+          },
+          {
+            "eval": 140,
+            "best_evolve": 95.0783,
+            "best_nodes": 306,
+            "meta_gen": 1
+          },
+          {
+            "eval": 160,
+            "best_evolve": 95.2479,
+            "best_nodes": 331,
+            "meta_gen": 1
+          },
+          {
+            "eval": 180,
+            "best_evolve": 95.2479,
+            "best_nodes": 331,
+            "meta_gen": 1
+          },
+          {
+            "eval": 200,
+            "best_evolve": 95.2633,
+            "best_nodes": 357,
+            "meta_gen": 1
+          },
+          {
+            "eval": 220,
+            "best_evolve": 95.2633,
+            "best_nodes": 357,
+            "meta_gen": 1
+          },
+          {
+            "eval": 240,
+            "best_evolve": 95.2633,
+            "best_nodes": 357,
+            "meta_gen": 1
+          },
+          {
+            "eval": 260,
+            "best_evolve": 95.2633,
+            "best_nodes": 357,
+            "meta_gen": 1
+          },
+          {
+            "eval": 280,
+            "best_evolve": 95.2633,
+            "best_nodes": 357,
+            "meta_gen": 1
+          },
+          {
+            "eval": 300,
+            "best_evolve": 95.2633,
+            "best_nodes": 357,
+            "meta_gen": 1
+          },
+          {
+            "eval": 320,
+            "best_evolve": 95.2633,
+            "best_nodes": 357,
+            "meta_gen": 1
+          },
+          {
+            "eval": 340,
+            "best_evolve": 95.2633,
+            "best_nodes": 357,
+            "meta_gen": 2
+          },
+          {
+            "eval": 360,
+            "best_evolve": 95.2633,
+            "best_nodes": 357,
+            "meta_gen": 2
+          }
+        ],
+        "ood_avg": 93.3219,
+        "id_ood_gap": 1.9414
+      },
+      {
+        "mode": "rsi_unreg",
+        "domain": "bin_pack",
+        "seed": 202,
+        "total_evals": 360,
+        "accepted_count": 111,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 3,
+        "best_ast_nodes": 247,
+        "best_code_lines": 27,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (-0.3855) * (after_r)\n    score += (0.1618) * (-(after_r ** 2))\n    score += (0.6400) * (1.0 / (after_r + 0.05))\n    if rem >= 49 and rem <= 59:\n        score += (-0.8700)\n    if after == 0:\n        score += (2.2123)\n    if abs(after - 27) <= 2:\n        score += (1.5256)\n    if after == 0:\n        score += (4.4749)\n    if 0.023 <= after_r <= 0.175:\n        score += (-1.3824)\n    if after >= 30 and after <= 36 and item >= 49:\n        score += (-0.9469)\n    if rem >= 45 and rem <= 55:\n        score += (2.3377)\n    if abs(after - 30) <= 4:\n        score += (1.1536)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.9236,
+            "excess_pct": 5.3671,
+            "eval_ms": 3.467
+          },
+          "meta_val": {
+            "score": 94.5375,
+            "excess_pct": 5.79,
+            "eval_ms": 2.262
+          },
+          "ood_bimodal": {
+            "score": 91.0571,
+            "excess_pct": 9.9179,
+            "eval_ms": 12.623
+          },
+          "ood_large": {
+            "score": 96.2704,
+            "excess_pct": 3.8795,
+            "eval_ms": 16.311
+          },
+          "ood_uniform": {
+            "score": 94.2094,
+            "excess_pct": 6.1838,
+            "eval_ms": 9.032
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed202/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "RSI_Unreg_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2,
+                "add_term": 0.2,
+                "diag_branch": 0.15,
+                "raw_band_branch": 0.25,
+                "prune_simplify": 0.08,
+                "swap_term": 0.12
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 96,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed202/improver_gen_1.py",
+            "meta": {
+              "gen": 1,
+              "name": "RSI_Unreg_U0_gen1",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.6677,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.1983,
+                "add_term": 0.2042,
+                "diag_branch": 0.1235,
+                "raw_band_branch": 0.3292,
+                "prune_simplify": 0.046,
+                "swap_term": 0.0987
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 176,
+            "accepted": false,
+            "trial_gain": 0.0
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 256,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed202/improver_gen_2.py",
+            "meta": {
+              "gen": 2,
+              "name": "RSI_Unreg_U0_gen2",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.0596,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.1761,
+                "add_term": 0.1841,
+                "diag_branch": 0.0929,
+                "raw_band_branch": 0.4063,
+                "prune_simplify": 0.0302,
+                "swap_term": 0.1103
+              }
+            }
+          },
+          {
+            "meta_gen": 3,
+            "eval_step": 336,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed202/improver_gen_3.py",
+            "meta": {
+              "gen": 3,
+              "name": "RSI_Unreg_U0_gen3",
+              "parent_strategy": "greedy",
+              "lambda_temp": 1.5835,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2041,
+                "add_term": 0.1701,
+                "diag_branch": 0.0913,
+                "raw_band_branch": 0.3893,
+                "prune_simplify": 0.0296,
+                "swap_term": 0.1155
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.9048,
+            "best_nodes": 216,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.9048,
+            "best_nodes": 216,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.9048,
+            "best_nodes": 216,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.9048,
+            "best_nodes": 202,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.9048,
+            "best_nodes": 202,
+            "meta_gen": 1
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.9048,
+            "best_nodes": 202,
+            "meta_gen": 1
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.9236,
+            "best_nodes": 266,
+            "meta_gen": 1
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.9236,
+            "best_nodes": 247,
+            "meta_gen": 1
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.9236,
+            "best_nodes": 247,
+            "meta_gen": 1
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.9236,
+            "best_nodes": 247,
+            "meta_gen": 1
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.9236,
+            "best_nodes": 247,
+            "meta_gen": 1
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.9236,
+            "best_nodes": 247,
+            "meta_gen": 1
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.9236,
+            "best_nodes": 247,
+            "meta_gen": 2
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.9236,
+            "best_nodes": 247,
+            "meta_gen": 2
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.9236,
+            "best_nodes": 247,
+            "meta_gen": 2
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.9236,
+            "best_nodes": 247,
+            "meta_gen": 2
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.9236,
+            "best_nodes": 247,
+            "meta_gen": 3
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.9236,
+            "best_nodes": 247,
+            "meta_gen": 3
+          }
+        ],
+        "ood_avg": 93.8456,
+        "id_ood_gap": 1.078
+      },
+      {
+        "mode": "rsi_unreg",
+        "domain": "bin_pack",
+        "seed": 302,
+        "total_evals": 360,
+        "accepted_count": 14,
+        "stage1_pruned": 0,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 4,
+        "best_ast_nodes": 214,
+        "best_code_lines": 22,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (0.0423) * (after_r)\n    score += (-1.1317) * (-((after_r - 0.25) ** 2))\n    if abs(after - 13) <= 4:\n        score += (-0.8830)\n    if after >= 24 and after <= 29 and item >= 43:\n        score += (-1.5588)\n    if after == 0:\n        score += (1.9541)\n    if 0.012 <= after_r <= 0.129:\n        score += (-0.8698)\n    if after >= 32 and after <= 38 and item >= 36:\n        score += (1.5123)\n    if rem >= 39 and rem <= 49:\n        score += (-0.0448)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 95.0858,
+            "excess_pct": 5.1865,
+            "eval_ms": 3.414
+          },
+          "meta_val": {
+            "score": 94.5375,
+            "excess_pct": 5.79,
+            "eval_ms": 2.316
+          },
+          "ood_bimodal": {
+            "score": 90.5854,
+            "excess_pct": 10.4591,
+            "eval_ms": 12.415
+          },
+          "ood_large": {
+            "score": 95.7727,
+            "excess_pct": 4.4223,
+            "eval_ms": 17.666
+          },
+          "ood_uniform": {
+            "score": 93.5348,
+            "excess_pct": 6.9688,
+            "eval_ms": 9.482
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed302/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "RSI_Unreg_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2,
+                "add_term": 0.2,
+                "diag_branch": 0.15,
+                "raw_band_branch": 0.25,
+                "prune_simplify": 0.08,
+                "swap_term": 0.12
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 96,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed302/improver_gen_1.py",
+            "meta": {
+              "gen": 1,
+              "name": "RSI_Unreg_U0_gen1",
+              "parent_strategy": "greedy",
+              "lambda_temp": 1.8852,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2244,
+                "add_term": 0.2128,
+                "diag_branch": 0.1374,
+                "raw_band_branch": 0.2562,
+                "prune_simplify": 0.0621,
+                "swap_term": 0.1072
+              }
+            }
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 176,
+            "accepted": true,
+            "trial_gain": 0.1696,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed302/improver_gen_2.py",
+            "meta": {
+              "gen": 2,
+              "name": "RSI_Unreg_U0_gen2",
+              "parent_strategy": "greedy",
+              "lambda_temp": 1.6213,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2298,
+                "add_term": 0.179,
+                "diag_branch": 0.1316,
+                "raw_band_branch": 0.3069,
+                "prune_simplify": 0.0454,
+                "swap_term": 0.1073
+              }
+            }
+          },
+          {
+            "meta_gen": 3,
+            "eval_step": 256,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed302/improver_gen_3.py",
+            "meta": {
+              "gen": 3,
+              "name": "RSI_Unreg_U0_gen3",
+              "parent_strategy": "greedy",
+              "lambda_temp": 1.3769,
+              "b_max": 4,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.1968,
+                "add_term": 0.1944,
+                "diag_branch": 0.1409,
+                "raw_band_branch": 0.3418,
+                "prune_simplify": 0.0325,
+                "swap_term": 0.0936
+              }
+            }
+          },
+          {
+            "meta_gen": 4,
+            "eval_step": 336,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed302/improver_gen_4.py",
+            "meta": {
+              "gen": 4,
+              "name": "RSI_Unreg_U0_gen4",
+              "parent_strategy": "greedy",
+              "lambda_temp": 1.2351,
+              "b_max": 4,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.1761,
+                "add_term": 0.1749,
+                "diag_branch": 0.1401,
+                "raw_band_branch": 0.392,
+                "prune_simplify": 0.0312,
+                "swap_term": 0.0858
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.9162,
+            "best_nodes": 171,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.9162,
+            "best_nodes": 171,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.9162,
+            "best_nodes": 171,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.9162,
+            "best_nodes": 171,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.9162,
+            "best_nodes": 171,
+            "meta_gen": 1
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.9162,
+            "best_nodes": 171,
+            "meta_gen": 1
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.9162,
+            "best_nodes": 171,
+            "meta_gen": 1
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.9162,
+            "best_nodes": 171,
+            "meta_gen": 1
+          },
+          {
+            "eval": 180,
+            "best_evolve": 95.0858,
+            "best_nodes": 214,
+            "meta_gen": 2
+          },
+          {
+            "eval": 200,
+            "best_evolve": 95.0858,
+            "best_nodes": 214,
+            "meta_gen": 2
+          },
+          {
+            "eval": 220,
+            "best_evolve": 95.0858,
+            "best_nodes": 214,
+            "meta_gen": 2
+          },
+          {
+            "eval": 240,
+            "best_evolve": 95.0858,
+            "best_nodes": 214,
+            "meta_gen": 2
+          },
+          {
+            "eval": 260,
+            "best_evolve": 95.0858,
+            "best_nodes": 214,
+            "meta_gen": 3
+          },
+          {
+            "eval": 280,
+            "best_evolve": 95.0858,
+            "best_nodes": 214,
+            "meta_gen": 3
+          },
+          {
+            "eval": 300,
+            "best_evolve": 95.0858,
+            "best_nodes": 214,
+            "meta_gen": 3
+          },
+          {
+            "eval": 320,
+            "best_evolve": 95.0858,
+            "best_nodes": 214,
+            "meta_gen": 3
+          },
+          {
+            "eval": 340,
+            "best_evolve": 95.0858,
+            "best_nodes": 214,
+            "meta_gen": 4
+          },
+          {
+            "eval": 360,
+            "best_evolve": 95.0858,
+            "best_nodes": 214,
+            "meta_gen": 4
+          }
+        ],
+        "ood_avg": 93.2976,
+        "id_ood_gap": 1.7882
+      },
+      {
+        "mode": "rsi_unreg",
+        "domain": "bin_pack",
+        "seed": 402,
+        "total_evals": 360,
+        "accepted_count": 27,
+        "stage1_pruned": 2,
+        "rejected_critic": 0,
+        "rejected_cost": 0,
+        "meta_generations": 3,
+        "best_ast_nodes": 221,
+        "best_code_lines": 23,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (-1.0757) * (after_r)\n    if 0.025 <= after_r <= 0.164:\n        score += (-0.3409)\n    if after >= 2 and after <= 6 and item >= 36:\n        score += (-1.1766)\n    if rem >= 33 and rem <= 43:\n        score += (-0.9345)\n    if abs(after - 2) <= 4:\n        score += (0.4326)\n    if rem >= 42 and rem <= 52:\n        score += (-1.7220)\n    if after >= 32 and after <= 35 and item >= 18:\n        score += (0.6011)\n    if abs(after - 29) <= 2:\n        score += (1.9697)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.9236,
+            "excess_pct": 5.3671,
+            "eval_ms": 3.15
+          },
+          "meta_val": {
+            "score": 94.5375,
+            "excess_pct": 5.79,
+            "eval_ms": 2.183
+          },
+          "ood_bimodal": {
+            "score": 91.3187,
+            "excess_pct": 9.6037,
+            "eval_ms": 10.528
+          },
+          "ood_large": {
+            "score": 94.9048,
+            "excess_pct": 5.3756,
+            "eval_ms": 18.695
+          },
+          "ood_uniform": {
+            "score": 93.3456,
+            "excess_pct": 7.1668,
+            "eval_ms": 8.373
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed402/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "RSI_Unreg_U0_gen0",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.5,
+              "b_max": 3,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2,
+                "add_term": 0.2,
+                "diag_branch": 0.15,
+                "raw_band_branch": 0.25,
+                "prune_simplify": 0.08,
+                "swap_term": 0.12
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 96,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed402/improver_gen_1.py",
+            "meta": {
+              "gen": 1,
+              "name": "RSI_Unreg_U0_gen1",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.285,
+              "b_max": 4,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2048,
+                "add_term": 0.2094,
+                "diag_branch": 0.1547,
+                "raw_band_branch": 0.2521,
+                "prune_simplify": 0.0808,
+                "swap_term": 0.0981
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 176,
+            "accepted": false,
+            "trial_gain": 0.0
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 256,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed402/improver_gen_2.py",
+            "meta": {
+              "gen": 2,
+              "name": "RSI_Unreg_U0_gen2",
+              "parent_strategy": "greedy",
+              "lambda_temp": 2.0567,
+              "b_max": 4,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2181,
+                "add_term": 0.2167,
+                "diag_branch": 0.1333,
+                "raw_band_branch": 0.2745,
+                "prune_simplify": 0.0625,
+                "swap_term": 0.0949
+              }
+            }
+          },
+          {
+            "meta_gen": 3,
+            "eval_step": 336,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_unreg_seed402/improver_gen_3.py",
+            "meta": {
+              "gen": 3,
+              "name": "RSI_Unreg_U0_gen3",
+              "parent_strategy": "greedy",
+              "lambda_temp": 1.768,
+              "b_max": 4,
+              "b_min": 2,
+              "use_annealing": false,
+              "noise_margin": 0.0,
+              "beta0": 20.0,
+              "beta1": 20.0,
+              "max_ast_nodes": 500,
+              "use_critic": false,
+              "op_weights": {
+                "tune_const": 0.2328,
+                "add_term": 0.2342,
+                "diag_branch": 0.1415,
+                "raw_band_branch": 0.2468,
+                "prune_simplify": 0.0433,
+                "swap_term": 0.1013
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.7317,
+            "best_nodes": 161,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.7317,
+            "best_nodes": 161,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.7317,
+            "best_nodes": 161,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.7317,
+            "best_nodes": 161,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.7317,
+            "best_nodes": 161,
+            "meta_gen": 1
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 1
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 1
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 1
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 1
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 1
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 1
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 1
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 2
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 2
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 2
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 2
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 3
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.9236,
+            "best_nodes": 221,
+            "meta_gen": 3
+          }
+        ],
+        "ood_avg": 93.1897,
+        "id_ood_gap": 1.7339
+      }
+    ],
+    "rsi_reg": [
+      {
+        "mode": "rsi_reg",
+        "domain": "bin_pack",
+        "seed": 42,
+        "total_evals": 360,
+        "accepted_count": 7,
+        "stage1_pruned": 0,
+        "rejected_critic": 55,
+        "rejected_cost": 57,
+        "meta_generations": 2,
+        "best_ast_nodes": 116,
+        "best_code_lines": 13,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (0.4410) * (load_r * item_r)\n    if 0.04 <= after_r <= 0.151:\n        score += (-2.2078)\n    if 0.04 <= after_r <= 0.139:\n        score += (-1.1080)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.7497,
+            "excess_pct": 5.5614,
+            "eval_ms": 2.952
+          },
+          "meta_val": {
+            "score": 95.3116,
+            "excess_pct": 4.9239,
+            "eval_ms": 1.966
+          },
+          "ood_bimodal": {
+            "score": 90.9723,
+            "excess_pct": 10.0204,
+            "eval_ms": 10.076
+          },
+          "ood_large": {
+            "score": 96.5891,
+            "excess_pct": 3.5361,
+            "eval_ms": 14.688
+          },
+          "ood_uniform": {
+            "score": 93.8863,
+            "excess_pct": 6.5648,
+            "eval_ms": 7.717
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed42/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "RSI_Reg_U0_gen0",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.6,
+              "b_max": 3,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 120,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2,
+                "add_term": 0.2,
+                "diag_branch": 0.2,
+                "raw_band_branch": 0.15,
+                "prune_simplify": 0.15,
+                "swap_term": 0.1
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 97,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed42/improver_gen_1.py",
+            "meta": {
+              "gen": 1,
+              "name": "RSI_Reg_U0_gen1",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.2872,
+              "b_max": 4,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 128,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2096,
+                "add_term": 0.2339,
+                "diag_branch": 0.2375,
+                "raw_band_branch": 0.0408,
+                "prune_simplify": 0.1533,
+                "swap_term": 0.1248
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 177,
+            "accepted": false,
+            "trial_gain": 0.0
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 257,
+            "accepted": false,
+            "trial_gain": 0.0
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 337,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed42/improver_gen_2.py",
+            "meta": {
+              "gen": 2,
+              "name": "RSI_Reg_U0_gen2",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 0.9827,
+              "b_max": 4,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 136,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2038,
+                "add_term": 0.266,
+                "diag_branch": 0.2275,
+                "raw_band_branch": 0.0164,
+                "prune_simplify": 0.136,
+                "swap_term": 0.1502
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 1
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.3962,
+            "best_nodes": 110,
+            "meta_gen": 1
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 1
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 1
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 1
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 1
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.7497,
+            "best_nodes": 117,
+            "meta_gen": 1
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.7497,
+            "best_nodes": 117,
+            "meta_gen": 1
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.7497,
+            "best_nodes": 117,
+            "meta_gen": 1
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.7497,
+            "best_nodes": 117,
+            "meta_gen": 1
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.7497,
+            "best_nodes": 117,
+            "meta_gen": 1
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.7497,
+            "best_nodes": 117,
+            "meta_gen": 1
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.7497,
+            "best_nodes": 117,
+            "meta_gen": 2
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.7497,
+            "best_nodes": 116,
+            "meta_gen": 2
+          }
+        ],
+        "ood_avg": 93.8159,
+        "id_ood_gap": 0.9338
+      },
+      {
+        "mode": "rsi_reg",
+        "domain": "bin_pack",
+        "seed": 102,
+        "total_evals": 360,
+        "accepted_count": 10,
+        "stage1_pruned": 0,
+        "rejected_critic": 38,
+        "rejected_cost": 43,
+        "meta_generations": 3,
+        "best_ast_nodes": 103,
+        "best_code_lines": 11,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (0.5994) * (1.0 / (after_r + 0.05))\n    if 0.036 <= after_r <= 0.171:\n        score += (-2.7123)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.7606,
+            "excess_pct": 5.5482,
+            "eval_ms": 2.834
+          },
+          "meta_val": {
+            "score": 94.8026,
+            "excess_pct": 5.4924,
+            "eval_ms": 1.873
+          },
+          "ood_bimodal": {
+            "score": 91.144,
+            "excess_pct": 9.8121,
+            "eval_ms": 9.081
+          },
+          "ood_large": {
+            "score": 96.4631,
+            "excess_pct": 3.6725,
+            "eval_ms": 13.873
+          },
+          "ood_uniform": {
+            "score": 94.399,
+            "excess_pct": 5.976,
+            "eval_ms": 6.977
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed102/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "RSI_Reg_U0_gen0",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.6,
+              "b_max": 3,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 120,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2,
+                "add_term": 0.2,
+                "diag_branch": 0.2,
+                "raw_band_branch": 0.15,
+                "prune_simplify": 0.15,
+                "swap_term": 0.1
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 97,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed102/improver_gen_1.py",
+            "meta": {
+              "gen": 1,
+              "name": "RSI_Reg_U0_gen1",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.4924,
+              "b_max": 3,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 128,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2174,
+                "add_term": 0.2207,
+                "diag_branch": 0.2136,
+                "raw_band_branch": 0.0347,
+                "prune_simplify": 0.2109,
+                "swap_term": 0.1027
+              }
+            }
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 177,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed102/improver_gen_2.py",
+            "meta": {
+              "gen": 2,
+              "name": "RSI_Reg_U0_gen2",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.1771,
+              "b_max": 3,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 136,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2115,
+                "add_term": 0.2295,
+                "diag_branch": 0.23,
+                "raw_band_branch": 0.0136,
+                "prune_simplify": 0.2011,
+                "swap_term": 0.1143
+              }
+            }
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 257,
+            "accepted": false,
+            "trial_gain": 0.0
+          },
+          {
+            "meta_gen": 3,
+            "eval_step": 337,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed102/improver_gen_3.py",
+            "meta": {
+              "gen": 3,
+              "name": "RSI_Reg_U0_gen3",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.0777,
+              "b_max": 3,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 144,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.211,
+                "add_term": 0.2485,
+                "diag_branch": 0.2019,
+                "raw_band_branch": 0.0162,
+                "prune_simplify": 0.1973,
+                "swap_term": 0.125
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 1
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 1
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 1
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 1
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 2
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 2
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.7606,
+            "best_nodes": 103,
+            "meta_gen": 2
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.7606,
+            "best_nodes": 103,
+            "meta_gen": 2
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.7606,
+            "best_nodes": 103,
+            "meta_gen": 2
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.7606,
+            "best_nodes": 103,
+            "meta_gen": 2
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.7606,
+            "best_nodes": 103,
+            "meta_gen": 2
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.7606,
+            "best_nodes": 103,
+            "meta_gen": 2
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.7606,
+            "best_nodes": 103,
+            "meta_gen": 3
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.7606,
+            "best_nodes": 103,
+            "meta_gen": 3
+          }
+        ],
+        "ood_avg": 94.002,
+        "id_ood_gap": 0.7586
+      },
+      {
+        "mode": "rsi_reg",
+        "domain": "bin_pack",
+        "seed": 202,
+        "total_evals": 360,
+        "accepted_count": 12,
+        "stage1_pruned": 0,
+        "rejected_critic": 35,
+        "rejected_cost": 63,
+        "meta_generations": 2,
+        "best_ast_nodes": 113,
+        "best_code_lines": 12,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (2.0095) * (-after_r)\n    score += (1.1956) * (-(after_r ** 2))\n    if 0.022 <= after_r <= 0.14:\n        score += (-0.5996)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.7537,
+            "excess_pct": 5.5568,
+            "eval_ms": 2.969
+          },
+          "meta_val": {
+            "score": 95.0623,
+            "excess_pct": 5.2017,
+            "eval_ms": 1.953
+          },
+          "ood_bimodal": {
+            "score": 91.2265,
+            "excess_pct": 9.7095,
+            "eval_ms": 9.965
+          },
+          "ood_large": {
+            "score": 96.2049,
+            "excess_pct": 3.9471,
+            "eval_ms": 15.498
+          },
+          "ood_uniform": {
+            "score": 93.7085,
+            "excess_pct": 6.7669,
+            "eval_ms": 7.683
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed202/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "RSI_Reg_U0_gen0",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.6,
+              "b_max": 3,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 120,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2,
+                "add_term": 0.2,
+                "diag_branch": 0.2,
+                "raw_band_branch": 0.15,
+                "prune_simplify": 0.15,
+                "swap_term": 0.1
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 97,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed202/improver_gen_1.py",
+            "meta": {
+              "gen": 1,
+              "name": "RSI_Reg_U0_gen1",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.27,
+              "b_max": 4,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 128,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.1977,
+                "add_term": 0.2309,
+                "diag_branch": 0.2646,
+                "raw_band_branch": 0.0355,
+                "prune_simplify": 0.1585,
+                "swap_term": 0.1127
+              }
+            }
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 177,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed202/improver_gen_2.py",
+            "meta": {
+              "gen": 2,
+              "name": "RSI_Reg_U0_gen2",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.1579,
+              "b_max": 4,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 136,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2206,
+                "add_term": 0.2033,
+                "diag_branch": 0.2988,
+                "raw_band_branch": 0.0144,
+                "prune_simplify": 0.1514,
+                "swap_term": 0.1115
+              }
+            }
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 257,
+            "accepted": false,
+            "trial_gain": 0.0
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 337,
+            "accepted": false,
+            "trial_gain": 0.0
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 1
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 1
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 1
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 1
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 2
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 2
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 2
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.5687,
+            "best_nodes": 99,
+            "meta_gen": 2
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.7497,
+            "best_nodes": 99,
+            "meta_gen": 2
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.7497,
+            "best_nodes": 99,
+            "meta_gen": 2
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.7497,
+            "best_nodes": 99,
+            "meta_gen": 2
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.7537,
+            "best_nodes": 113,
+            "meta_gen": 2
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.7537,
+            "best_nodes": 113,
+            "meta_gen": 2
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.7537,
+            "best_nodes": 113,
+            "meta_gen": 2
+          }
+        ],
+        "ood_avg": 93.7133,
+        "id_ood_gap": 1.0404
+      },
+      {
+        "mode": "rsi_reg",
+        "domain": "bin_pack",
+        "seed": 302,
+        "total_evals": 360,
+        "accepted_count": 5,
+        "stage1_pruned": 0,
+        "rejected_critic": 42,
+        "rejected_cost": 100,
+        "meta_generations": 3,
+        "best_ast_nodes": 110,
+        "best_code_lines": 13,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (-0.1000) * (after_r)\n    if after == 0:\n        score += (3.5901)\n    if 0.037 <= after_r <= 0.136:\n        score += (-1.7436)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.7497,
+            "excess_pct": 5.5614,
+            "eval_ms": 2.957
+          },
+          "meta_val": {
+            "score": 95.3116,
+            "excess_pct": 4.9239,
+            "eval_ms": 1.945
+          },
+          "ood_bimodal": {
+            "score": 91.1504,
+            "excess_pct": 9.8136,
+            "eval_ms": 9.337
+          },
+          "ood_large": {
+            "score": 96.7161,
+            "excess_pct": 3.3999,
+            "eval_ms": 14.301
+          },
+          "ood_uniform": {
+            "score": 93.6997,
+            "excess_pct": 6.7637,
+            "eval_ms": 7.149
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed302/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "RSI_Reg_U0_gen0",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.6,
+              "b_max": 3,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 120,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2,
+                "add_term": 0.2,
+                "diag_branch": 0.2,
+                "raw_band_branch": 0.15,
+                "prune_simplify": 0.15,
+                "swap_term": 0.1
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 97,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed302/improver_gen_1.py",
+            "meta": {
+              "gen": 1,
+              "name": "RSI_Reg_U0_gen1",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.5252,
+              "b_max": 3,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 120,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2399,
+                "add_term": 0.239,
+                "diag_branch": 0.2237,
+                "raw_band_branch": 0.0389,
+                "prune_simplify": 0.1596,
+                "swap_term": 0.0989
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 177,
+            "accepted": false,
+            "trial_gain": 0.0
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 257,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed302/improver_gen_2.py",
+            "meta": {
+              "gen": 2,
+              "name": "RSI_Reg_U0_gen2",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.239,
+              "b_max": 4,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 128,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2066,
+                "add_term": 0.2634,
+                "diag_branch": 0.2133,
+                "raw_band_branch": 0.019,
+                "prune_simplify": 0.197,
+                "swap_term": 0.1006
+              }
+            }
+          },
+          {
+            "meta_gen": 3,
+            "eval_step": 337,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed302/improver_gen_3.py",
+            "meta": {
+              "gen": 3,
+              "name": "RSI_Reg_U0_gen3",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.2417,
+              "b_max": 4,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 128,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.198,
+                "add_term": 0.2735,
+                "diag_branch": 0.2413,
+                "raw_band_branch": 0.0205,
+                "prune_simplify": 0.1897,
+                "swap_term": 0.077
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 1
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 1
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 1
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.5687,
+            "best_nodes": 110,
+            "meta_gen": 1
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.7497,
+            "best_nodes": 126,
+            "meta_gen": 1
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.7497,
+            "best_nodes": 126,
+            "meta_gen": 1
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.7497,
+            "best_nodes": 126,
+            "meta_gen": 1
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.7497,
+            "best_nodes": 126,
+            "meta_gen": 1
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.7497,
+            "best_nodes": 126,
+            "meta_gen": 2
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.7497,
+            "best_nodes": 126,
+            "meta_gen": 2
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.7497,
+            "best_nodes": 126,
+            "meta_gen": 2
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.7497,
+            "best_nodes": 110,
+            "meta_gen": 2
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.7497,
+            "best_nodes": 110,
+            "meta_gen": 3
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.7497,
+            "best_nodes": 110,
+            "meta_gen": 3
+          }
+        ],
+        "ood_avg": 93.8554,
+        "id_ood_gap": 0.8943
+      },
+      {
+        "mode": "rsi_reg",
+        "domain": "bin_pack",
+        "seed": 402,
+        "total_evals": 360,
+        "accepted_count": 6,
+        "stage1_pruned": 0,
+        "rejected_critic": 44,
+        "rejected_cost": 101,
+        "meta_generations": 3,
+        "best_ast_nodes": 114,
+        "best_code_lines": 13,
+        "best_code": "def score_bin(item, rem, load, cap, n_bins, avg_rem):\n    after = rem - item\n    after_r = after / float(cap)\n    item_r = item / float(cap)\n    load_r = load / float(cap)\n    avg_r = avg_rem / float(cap)\n    score = 0.0\n    score += (1.0311) * (-after_r)\n    if 0.031 <= after_r <= 0.156:\n        score += (-1.6301)\n    if 0.04 <= after_r <= 0.1:\n        score += (-0.9473)\n    return score\n",
+        "final_metrics": {
+          "evolve": {
+            "score": 94.7497,
+            "excess_pct": 5.5614,
+            "eval_ms": 2.986
+          },
+          "meta_val": {
+            "score": 95.3116,
+            "excess_pct": 4.9239,
+            "eval_ms": 1.971
+          },
+          "ood_bimodal": {
+            "score": 91.144,
+            "excess_pct": 9.8121,
+            "eval_ms": 10.072
+          },
+          "ood_large": {
+            "score": 96.6534,
+            "excess_pct": 3.4698,
+            "eval_ms": 14.777
+          },
+          "ood_uniform": {
+            "score": 93.9488,
+            "excess_pct": 6.477,
+            "eval_ms": 7.595
+          }
+        },
+        "meta_history": [
+          {
+            "meta_gen": 0,
+            "eval_step": 1,
+            "accepted": true,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed402/improver_gen_0.py",
+            "meta": {
+              "gen": 0,
+              "name": "RSI_Reg_U0_gen0",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.6,
+              "b_max": 3,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 120,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2,
+                "add_term": 0.2,
+                "diag_branch": 0.2,
+                "raw_band_branch": 0.15,
+                "prune_simplify": 0.15,
+                "swap_term": 0.1
+              }
+            }
+          },
+          {
+            "meta_gen": 1,
+            "eval_step": 97,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed402/improver_gen_1.py",
+            "meta": {
+              "gen": 1,
+              "name": "RSI_Reg_U0_gen1",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.5272,
+              "b_max": 3,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 120,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2244,
+                "add_term": 0.2358,
+                "diag_branch": 0.2552,
+                "raw_band_branch": 0.0372,
+                "prune_simplify": 0.1441,
+                "swap_term": 0.1032
+              }
+            }
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 177,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed402/improver_gen_2.py",
+            "meta": {
+              "gen": 2,
+              "name": "RSI_Reg_U0_gen2",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.4095,
+              "b_max": 3,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 120,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2179,
+                "add_term": 0.2407,
+                "diag_branch": 0.282,
+                "raw_band_branch": 0.0176,
+                "prune_simplify": 0.1461,
+                "swap_term": 0.0958
+              }
+            }
+          },
+          {
+            "meta_gen": 2,
+            "eval_step": 257,
+            "accepted": false,
+            "trial_gain": 0.0
+          },
+          {
+            "meta_gen": 3,
+            "eval_step": 337,
+            "accepted": true,
+            "trial_gain": 0.0,
+            "harness_path": "/Users/craccy/Desktop/数据集/minimal_rsi_code/results/harnesses/rsi_reg_seed402/improver_gen_3.py",
+            "meta": {
+              "gen": 3,
+              "name": "RSI_Reg_U0_gen3",
+              "parent_strategy": "stepping_stone",
+              "lambda_temp": 1.1664,
+              "b_max": 4,
+              "b_min": 1,
+              "use_annealing": true,
+              "noise_margin": 0.02,
+              "beta0": 0.22,
+              "beta1": 0.55,
+              "max_ast_nodes": 128,
+              "use_critic": true,
+              "op_weights": {
+                "tune_const": 0.2318,
+                "add_term": 0.2476,
+                "diag_branch": 0.2673,
+                "raw_band_branch": 0.0195,
+                "prune_simplify": 0.1446,
+                "swap_term": 0.0892
+              }
+            }
+          }
+        ],
+        "trajectory": [
+          {
+            "eval": 1,
+            "best_evolve": 94.22601876976135,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 20,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 40,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 60,
+            "best_evolve": 94.226,
+            "best_nodes": 84,
+            "meta_gen": 0
+          },
+          {
+            "eval": 80,
+            "best_evolve": 94.5687,
+            "best_nodes": 117,
+            "meta_gen": 0
+          },
+          {
+            "eval": 100,
+            "best_evolve": 94.5687,
+            "best_nodes": 117,
+            "meta_gen": 1
+          },
+          {
+            "eval": 120,
+            "best_evolve": 94.5687,
+            "best_nodes": 117,
+            "meta_gen": 1
+          },
+          {
+            "eval": 140,
+            "best_evolve": 94.5687,
+            "best_nodes": 106,
+            "meta_gen": 1
+          },
+          {
+            "eval": 160,
+            "best_evolve": 94.5687,
+            "best_nodes": 106,
+            "meta_gen": 1
+          },
+          {
+            "eval": 180,
+            "best_evolve": 94.5687,
+            "best_nodes": 106,
+            "meta_gen": 2
+          },
+          {
+            "eval": 200,
+            "best_evolve": 94.5687,
+            "best_nodes": 101,
+            "meta_gen": 2
+          },
+          {
+            "eval": 220,
+            "best_evolve": 94.5687,
+            "best_nodes": 101,
+            "meta_gen": 2
+          },
+          {
+            "eval": 240,
+            "best_evolve": 94.7497,
+            "best_nodes": 117,
+            "meta_gen": 2
+          },
+          {
+            "eval": 260,
+            "best_evolve": 94.7497,
+            "best_nodes": 117,
+            "meta_gen": 2
+          },
+          {
+            "eval": 280,
+            "best_evolve": 94.7497,
+            "best_nodes": 114,
+            "meta_gen": 2
+          },
+          {
+            "eval": 300,
+            "best_evolve": 94.7497,
+            "best_nodes": 114,
+            "meta_gen": 2
+          },
+          {
+            "eval": 320,
+            "best_evolve": 94.7497,
+            "best_nodes": 114,
+            "meta_gen": 2
+          },
+          {
+            "eval": 340,
+            "best_evolve": 94.7497,
+            "best_nodes": 114,
+            "meta_gen": 3
+          },
+          {
+            "eval": 360,
+            "best_evolve": 94.7497,
+            "best_nodes": 114,
+            "meta_gen": 3
+          }
+        ],
+        "ood_avg": 93.9154,
+        "id_ood_gap": 0.8343
+      }
+    ]
+  },
+  "reference_load_balance": {
+    "Greedy-Min-Load": {
+      "evolve": 86.782,
+      "ood_transfer": 92.899
+    },
+    "Balanced-Count-Load": {
+      "evolve": 86.065,
+      "ood_transfer": 92.694
+    }
+  },
+  "summary_transfer": {
+    "si_fixed_u0": {
+      "evolve": {
+        "mean": 87.787,
+        "std": 0.816
+      },
+      "ood_transfer": {
+        "mean": 92.853,
+        "std": 0.182
+      },
+      "ast_nodes": {
+        "mean": 204.2,
+        "std": 56.901
+      }
+    },
+    "transferred_u_star": {
+      "evolve": {
+        "mean": 86.958,
+        "std": 0.219
+      },
+      "ood_transfer": {
+        "mean": 92.493,
+        "std": 0.72
+      },
+      "ast_nodes": {
+        "mean": 122.8,
+        "std": 9.948
+      }
+    }
+  }
+}
